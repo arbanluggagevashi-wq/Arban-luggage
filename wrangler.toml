@@ -1,0 +1,17 @@
+name = "arban-luggage"
+main = "worker.js"
+compatibility_date = "2026-12-12"
+
+[assets]
+directory = "./"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "arban-luggage-db"
+database_id = "PASTE_D1_DATABASE_ID_HERE"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "arban-luggage-images"
